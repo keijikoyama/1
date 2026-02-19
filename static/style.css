@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 560px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+#todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#todo-input:focus {
+  border-color: #4f80ff;
+}
+
+#todo-form button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  background: #4f80ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#todo-form button:hover {
+  background: #3366ee;
+}
+
+#todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#todo-list li {
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  transition: opacity 0.2s;
+}
+
+#todo-list li.done .title {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.title {
+  flex: 1;
+  font-size: 1rem;
+  color: #333;
+  word-break: break-word;
+  margin-right: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.actions button {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.toggle-btn {
+  background: #e8f0fe;
+  color: #4f80ff;
+}
+
+.toggle-btn:hover {
+  background: #c5d6fc;
+}
+
+.delete-btn {
+  background: #fde8e8;
+  color: #e55;
+}
+
+.delete-btn:hover {
+  background: #fac5c5;
+}
+
+.empty {
+  text-align: center;
+  color: #aaa;
+  font-size: 0.95rem;
+  padding: 24px 0;
+  background: none !important;
+  box-shadow: none !important;
+}
